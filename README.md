@@ -6,13 +6,13 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shikt0?tab=repositories)
 ![Availability](https://img.shields.io/badge/Available_for-Engineering_roles-147D73?style=for-the-badge)
 
-**Final-year CSE student ? Stamford University Bangladesh ? Dhaka, Bangladesh**
+**Final-year CSE student | Stamford University Bangladesh | Dhaka, Bangladesh**
 
 </div>
 
 ## 01 / Engineering focus
 
-I build full-stack applications and explore how AI can interact with physical systems. My work spans web development, machine learning, edge robotics and embedded systems ? from application architecture and API design to sensor-driven control, testing and deployment.
+I build full-stack applications and explore how AI can interact with physical systems. My work spans web development, machine learning, edge robotics and embedded systems, from application architecture and API design to sensor-driven control, testing and deployment.
 
 | Discipline | What I work on |
 | :--- | :--- |
@@ -30,7 +30,7 @@ I build full-stack applications and explore how AI can interact with physical sy
 <p>Full-stack fashion e-commerce demo with product discovery, transactional checkout, inventory control, order tracking and an admin dashboard.</p>
 <p><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Node.js</code></p>
 <p><b>Engineering:</b> 24 automated tests passed in the local QA verification; deployed with Vercel, Render and Atlas.</p>
-<p><a href="https://shoply-portfolio.vercel.app/">Live demo</a> ? <a href="https://github.com/shikt0/shoply">Source code</a> ? <a href="https://github.com/shikt0/shoply/blob/main/docs/QA_FIX_REPORT.md">QA report</a></p>
+<p><a href="https://shoply-portfolio.vercel.app/">Live demo</a> | <a href="https://github.com/shikt0/shoply">Source code</a> | <a href="https://github.com/shikt0/shoply/blob/main/docs/QA_FIX_REPORT.md">QA report</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/shikt0/Medicare"><img src="https://raw.githubusercontent.com/shikt0/Medicare/main/docs/screenshots/guest-home.png" alt="MediCare patient portal screenshot" width="100%"></a>
@@ -38,7 +38,7 @@ I build full-stack applications and explore how AI can interact with physical sy
 <p>Healthcare management project with seven user roles, appointments, laboratory workflows, staff operations and a local AI assistant.</p>
 <p><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Ollama</code></p>
 <p><b>Engineering:</b> Role-based authorization, modular portals and cloud demo deployment. Local AI assistant is disabled in the hosted demo.</p>
-<p><a href="https://medicare-patient-azure.vercel.app/">Patient demo</a> ? <a href="https://medicare-staff.vercel.app/">Staff portal</a> ? <a href="https://github.com/shikt0/Medicare">Source code</a></p>
+<p><a href="https://medicare-patient-azure.vercel.app/">Patient demo</a> | <a href="https://medicare-staff.vercel.app/">Staff portal</a> | <a href="https://github.com/shikt0/Medicare">Source code</a></p>
 </td>
 </tr>
 </table>
@@ -49,7 +49,7 @@ I build full-stack applications and explore how AI can interact with physical sy
 | :--- | :--- | :--- |
 | MCP Project | Foundational MCP server and database-connected chatbot | [Source](https://github.com/shikt0/mcp-project) |
 | ML Project | Machine learning experiments | [Source](https://github.com/shikt0/ML-Project) |
-| Notes Management | MERN application with JWT authentication, role-based access and CRUD | [Frontend](https://github.com/shikt0/notes_frontend) ? [Backend](https://github.com/shikt0/notes_backend) ? [Demo](https://notes-frontend-ashy-three.vercel.app/) |
+| Notes Management | MERN application with JWT authentication, role-based access and CRUD | [Frontend](https://github.com/shikt0/notes_frontend) &middot; [Backend](https://github.com/shikt0/notes_backend) &middot; [Demo](https://notes-frontend-ashy-three.vercel.app/) |
 | CRUD App | .NET application development | [Source](https://github.com/shikt0/CrudApp-.NET) |
 
 ## 03 / Research & physical computing
@@ -86,6 +86,6 @@ Undergraduate research investigating whether persistent context can support LLM-
 
 **Open to entry-level software, AI/ML, robotics, embedded systems and IoT opportunities.**
 
-[Connect on LinkedIn](https://www.linkedin.com/in/osama-bin-alam-620b002a1/) ? [View all repositories](https://github.com/shikt0?tab=repositories)
+[Connect on LinkedIn](https://www.linkedin.com/in/osama-bin-alam-620b002a1/) | [View all repositories](https://github.com/shikt0?tab=repositories)
 
 </div>

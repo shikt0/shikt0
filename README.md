@@ -1,67 +1,99 @@
-<div align=center>
+<div align="center">
 
-# Hi, I'm Osama Bin Alam
+<img src="./assets/engineering-banner.svg" alt="Osama Bin Alam ? Engineering portfolio: Software Engineering, Applied AI, Robotics and IoT" width="100%" />
 
-### Software Engineering · AI/ML · Robotics · IoT
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-bin-alam-620b002a1/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shikt0?tab=repositories)
+![Availability](https://img.shields.io/badge/Available_for-Engineering_roles-147D73?style=for-the-badge)
 
-Final-year Computer Science & Engineering student at Stamford University Bangladesh
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/osama-bin-alam-620b002a1/)
-![Open to work](https://img.shields.io/badge/Open%20to%20work-Engineering-16803C?style=for-the-badge)
+**Final-year CSE student ? Stamford University Bangladesh ? Dhaka, Bangladesh**
 
 </div>
 
-## About me
+## 01 / Engineering focus
 
-I enjoy building software that connects intelligent systems with real-world applications. My interests span full-stack development, machine learning, autonomous robotics and embedded systems. I am seeking entry-level engineering roles and internships where I can contribute, learn and grow.
+I build full-stack applications and explore how AI can interact with physical systems. My work spans web development, machine learning, edge robotics and embedded systems ? from application architecture and API design to sensor-driven control, testing and deployment.
 
-## Featured work
+| Discipline | What I work on |
+| :--- | :--- |
+| **Software engineering** | MERN applications, REST APIs, authentication, database design, QA and cloud deployment |
+| **Applied AI & ML** | Local LLM integration, MCP, computer vision and supervised learning |
+| **Robotics & IoT** | Autonomous navigation, fault recovery, Arduino, ESP32, PID control and sensor integration |
 
-| Project | Focus | Explore |
+## 02 / Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shikt0/shoply"><img src="https://raw.githubusercontent.com/shikt0/shoply/main/docs/shoply-retail-final-desktop.png" alt="Shoply storefront screenshot" width="100%"></a>
+<h3>Shoply</h3>
+<p>Full-stack fashion e-commerce demo with product discovery, transactional checkout, inventory control, order tracking and an admin dashboard.</p>
+<p><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Node.js</code></p>
+<p><b>Engineering:</b> 24 automated tests passed in the local QA verification; deployed with Vercel, Render and Atlas.</p>
+<p><a href="https://shoply-portfolio.vercel.app/">Live demo</a> ? <a href="https://github.com/shikt0/shoply">Source code</a> ? <a href="https://github.com/shikt0/shoply/blob/main/docs/QA_FIX_REPORT.md">QA report</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shikt0/Medicare"><img src="https://raw.githubusercontent.com/shikt0/Medicare/main/docs/screenshots/guest-home.png" alt="MediCare patient portal screenshot" width="100%"></a>
+<h3>MediCare</h3>
+<p>Healthcare management project with seven user roles, appointments, laboratory workflows, staff operations and a local AI assistant.</p>
+<p><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Ollama</code></p>
+<p><b>Engineering:</b> Role-based authorization, modular portals and cloud demo deployment. Local AI assistant is disabled in the hosted demo.</p>
+<p><a href="https://medicare-patient-azure.vercel.app/">Patient demo</a> ? <a href="https://medicare-staff.vercel.app/">Staff portal</a> ? <a href="https://github.com/shikt0/Medicare">Source code</a></p>
+</td>
+</tr>
+</table>
+
+> These are portfolio demonstrations. Use fictional information only; free-tier backends may have cold starts.
+
+| Additional work | Focus | Repository |
 | :--- | :--- | :--- |
-| **MediCare** | Healthcare management and local AI integration | [Repository](https://github.com/shikt0/Medicare) |
-| **MCP Project** | Model Context Protocol and AI experimentation | [Repository](https://github.com/shikt0/mcp-project) |
-| **Notes Management** | Full-stack MERN application | [Frontend](https://github.com/shikt0/notes_frontend) · [Backend](https://github.com/shikt0/notes_backend) · [Live demo](https://notes-frontend-ashy-three.vercel.app/) |
-| **ML Project** | Machine learning experimentation | [Repository](https://github.com/shikt0/ML-Project) |
-| **CRUD App** | .NET application development | [Repository](https://github.com/shikt0/CrudApp-.NET) |
-| **Pac-Man** | Python game project | [Repository](https://github.com/shikt0/pac_man) |
+| MCP Project | Foundational MCP server and database-connected chatbot | [Source](https://github.com/shikt0/mcp-project) |
+| ML Project | Machine learning experiments | [Source](https://github.com/shikt0/ML-Project) |
+| Notes Management | MERN application with JWT authentication, role-based access and CRUD | [Frontend](https://github.com/shikt0/notes_frontend) ? [Backend](https://github.com/shikt0/notes_backend) ? [Demo](https://notes-frontend-ashy-three.vercel.app/) |
+| CRUD App | .NET application development | [Source](https://github.com/shikt0/CrudApp-.NET) |
 
-## Research & engineering
+## 03 / Research & physical computing
 
-- **Context-aware fault recovery in edge robotics:** Exploring LLM-assisted navigation, persistent context and safety-aware control using Webots and physical robot prototypes.
-- **Computer vision:** ESP32-CAM and Python-based face recognition.
-- **Embedded systems:** Arduino, sensor integration, PID line following and robotics prototypes.
+### Context-Aware Fault Recovery in Edge Robotics Using MCP
 
-## Technical toolkit
+Undergraduate research investigating whether persistent context can support LLM-assisted navigation and fault recovery in edge robots.
 
-**Languages**
+```text
+Sensor telemetry -> Context state -> LLM decision
+       |                                  |
+       +------ Safety validation <--------+
+                     |
+              Robot controller
+```
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+- Webots simulation and physical robot prototyping.
+- Classical autonomous navigation and LLM-assisted control.
+- Context history, obstacle detection, safety constraints and latency evaluation.
 
-**Full-stack development**
+**Other hardware projects:** ESP32-CAM face recognition using Python; PID-based line follower; Otto robot.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## 04 / Technology stack
 
-**AI, robotics & tools**
+| Area | Technologies |
+| :--- | :--- |
+| Languages | ![Python](https://img.shields.io/badge/Python-263548?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-263548?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-263548?style=flat-square) ![JS](https://img.shields.io/badge/JavaScript-263548?style=flat-square&logo=javascript) ![SQL](https://img.shields.io/badge/SQL-263548?style=flat-square) |
+| Web & databases | ![React](https://img.shields.io/badge/React-263548?style=flat-square&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-263548?style=flat-square&logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-263548?style=flat-square&logo=express) ![MongoDB](https://img.shields.io/badge/MongoDB-263548?style=flat-square&logo=mongodb) ![HTML](https://img.shields.io/badge/HTML5-263548?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-263548?style=flat-square&logo=css3) |
+| AI & robotics | ![OpenCV](https://img.shields.io/badge/OpenCV-263548?style=flat-square&logo=opencv) ![Ollama](https://img.shields.io/badge/Ollama-263548?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-263548?style=flat-square) ![Webots](https://img.shields.io/badge/Webots-263548?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-263548?style=flat-square&logo=arduino) ![ESP32](https://img.shields.io/badge/ESP32-263548?style=flat-square&logo=espressif) |
+| Delivery & QA | ![Git](https://img.shields.io/badge/Git-263548?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-263548?style=flat-square&logo=github) ![Playwright](https://img.shields.io/badge/Playwright-263548?style=flat-square) ![Postman](https://img.shields.io/badge/REST_APIs-263548?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-263548?style=flat-square&logo=vercel) ![Render](https://img.shields.io/badge/Render-263548?style=flat-square&logo=render) |
 
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Webots](https://img.shields.io/badge/Webots-Robotics-334155?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-Local%20LLMs-222222?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## 05 / Engineering principles
 
-## Let's connect
+- Build end-to-end systems that are demonstrable and maintainable.
+- Validate behavior with reproducible tests, not just screenshots.
+- Keep credentials private and enforce server-side authorization.
+- Treat safety and reliability as core requirements in physical AI systems.
 
-Based in Dhaka, Bangladesh. Open to opportunities in software engineering, AI/ML, robotics, embedded systems and IoT.
+---
 
-[Connect on LinkedIn](https://www.linkedin.com/in/osama-bin-alam-620b002a1/) · [Explore my repositories](https://github.com/shikt0?tab=repositories)
+<div align="center">
+
+**Open to entry-level software, AI/ML, robotics, embedded systems and IoT opportunities.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/osama-bin-alam-620b002a1/) ? [View all repositories](https://github.com/shikt0?tab=repositories)
+
+</div>

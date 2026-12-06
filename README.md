@@ -47,6 +47,7 @@ I build full-stack applications and explore how AI can interact with physical sy
 
 | Additional work | Focus | Repository |
 | :--- | :--- | :--- |
+| **ESP32-CAM Face Recognition** | Local IoT computer vision system using Python, OpenCV YuNet, SFace and Flask | [Source & setup](https://github.com/shikt0/ESP32-CAM-Face-Recognition) |
 | MCP Project | Foundational MCP server and database-connected chatbot | [Source](https://github.com/shikt0/mcp-project) |
 | ML Project | Machine learning experiments | [Source](https://github.com/shikt0/ML-Project) |
 | Notes Management | MERN application with JWT authentication, role-based access and CRUD | [Frontend](https://github.com/shikt0/notes_frontend) &middot; [Backend](https://github.com/shikt0/notes_backend) &middot; [Demo](https://notes-frontend-ashy-three.vercel.app/) |
@@ -62,7 +63,7 @@ Undergraduate research investigating whether persistent context can support LLM-
 - Classical autonomous navigation and LLM-assisted control.
 - Context history, obstacle detection, safety constraints and latency evaluation.
 
-**Other hardware projects:** ESP32-CAM face recognition using Python; PID-based line follower; Otto robot.
+**Other hardware projects:** [ESP32-CAM face recognition](https://github.com/shikt0/ESP32-CAM-Face-Recognition), PID-based line follower and Otto robot.
 
 ## 04 / Technology stack
 

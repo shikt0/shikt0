@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/engineering-banner.svg" alt="Osama Bin Alam ? Engineering portfolio: Software Engineering, Applied AI, Robotics and IoT" width="100%" />
+<img src="./assets/engineering-banner.svg" alt="Osama Bin Alam - Software Engineering, AI/ML, IoT/Robotics" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-bin-alam-620b002a1/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shikt0?tab=repositories)
@@ -57,14 +57,6 @@ I build full-stack applications and explore how AI can interact with physical sy
 ### Context-Aware Fault Recovery in Edge Robotics Using MCP
 
 Undergraduate research investigating whether persistent context can support LLM-assisted navigation and fault recovery in edge robots.
-
-```text
-Sensor telemetry -> Context state -> LLM decision
-       |                                  |
-       +------ Safety validation <--------+
-                     |
-              Robot controller
-```
 
 - Webots simulation and physical robot prototyping.
 - Classical autonomous navigation and LLM-assisted control.
